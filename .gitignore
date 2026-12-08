@@ -1,0 +1,13 @@
+# Data from Yahoo Finance (recreate it with download_data.py)
+*.csv
+
+# Local Python environments (recreate them with requirements.txt)
+venv/
+.venv/
+
+# Course assignment text (not mine to publish)
+335.md
+
+# Files that Python and Jupyter create automatically
+__pycache__/
+.ipynb_checkpoints/
